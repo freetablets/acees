@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://tablet-access-help-guide.pages.dev/sitemap.xml

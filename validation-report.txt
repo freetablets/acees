@@ -1,0 +1,7 @@
+index.html: 1148 words
+  freetablet link occurrences: 1
+lifeline-tablet-eligibility/index.html: 1216 words
+how-to-apply-for-tablet-help/index.html: 1027 words
+tablet-help-for-seniors/index.html: 990 words
+about/index.html: 530 words
+Total freetablet links in project: 1
